@@ -2,12 +2,12 @@
 title: Fragment colocation
 ---
 
-With fragment colocation, each component (function, class, UI element, and so
-on) of a client application defines locally the GraphQL fragments that outline
-its data requirements. This may be done in the same source file, or in
-`.graphql` files alongside it. These fragments are then composed in a way that
-mirrors the application logic, ultimately forming the operation that can be
-issued to the GraphQL server.
+With fragment colocation, each major data-handling component (function, class,
+UI element, and so on) of a client application defines locally the GraphQL
+fragments that outline its data requirements. This may be done in the same
+source file, or in `.graphql` files alongside it. These fragments are then
+composed in a way that mirrors the application logic, ultimately forming the
+operation that can be issued to the GraphQL server.
 
 ## Practices implemented
 
